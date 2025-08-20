@@ -24,6 +24,28 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a2b1b520-529f-4244-a7f2-eb780323542a"
+      }
+    },
+    "plugins": [
+      "expo-dev-client",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "manifest": {
+              "uses-permission": [
+                "com.android.alarm.permission.SET_ALARM",
+                "android.permission.WAKE_LOCK",
+                "android.permission.RECEIVE_BOOT_COMPLETED"
+              ]
+            }
+          }
+        }
+      ]
+    ]
   }
 }
