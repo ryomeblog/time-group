@@ -1,0 +1,4 @@
+/* NativeWind用のCSSファイル */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
