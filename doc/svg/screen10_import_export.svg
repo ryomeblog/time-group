@@ -1,0 +1,56 @@
+<svg viewBox="0 0 200 350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .screen-title { font: bold 14px sans-serif; fill: #1f2937; }
+      .nav-text { font: 12px sans-serif; fill: #374151; }
+      .content-text { font: 11px sans-serif; fill: #4b5563; }
+      .button-text { font: bold 10px sans-serif; fill: #ffffff; }
+      .time-text { font: bold 16px sans-serif; fill: #1f2937; }
+      .label-text { font: 10px sans-serif; fill: #6b7280; }
+    </style>
+  </defs>
+  
+  <!-- Phone Frame -->
+  <rect width="200" height="350" fill="#f9fafb" stroke="#d1d5db" stroke-width="2" rx="12"/>
+  
+  <!-- Status Bar -->
+  <rect x="0" y="0" width="200" height="25" fill="#000000" rx="12"/>
+  <text x="10" y="17" class="button-text" font-size="8">9:41</text>
+  <text x="180" y="17" class="button-text" font-size="8">100%</text>
+  
+  <!-- Header -->
+  <rect x="0" y="25" width="200" height="45" fill="#6b7280" rx="0"/>
+  <text x="25" y="52" class="button-text" font-size="16">← データ管理</text>
+  
+  <!-- Export Section -->
+  <text x="15" y="90" class="screen-title">エクスポート</text>
+  <rect x="15" y="100" width="170" height="60" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" rx="6"/>
+  <text x="25" y="118" class="content-text">現在の設定をJSONで出力</text>
+  <text x="25" y="132" class="label-text">• アラーム設定</text>
+  <text x="25" y="144" class="label-text">• タイマー設定</text>
+  <rect x="25" y="148" width="80" height="25" fill="#10b981" rx="4"/>
+  <text x="65" y="163" text-anchor="middle" class="button-text" font-size="10">エクスポート</text>
+  
+  <!-- Import Section -->
+  <text x="15" y="180" class="screen-title">インポート</text>
+  <rect x="15" y="190" width="170" height="100" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" rx="6"/>
+  <text x="25" y="208" class="content-text">JSONファイルから復元</text>
+  <text x="25" y="220" class="label-text">バックアップファイルを選択</text>
+  
+  <!-- File Selection Buttons -->
+  <rect x="25" y="230" width="70" height="25" fill="#3b82f6" rx="4"/>
+  <text x="60" y="245" text-anchor="middle" class="button-text" font-size="9">ファイル選択</text>
+  
+  <rect x="105" y="230" width="60" height="25" fill="#f59e0b" rx="4"/>
+  <text x="135" y="245" text-anchor="middle" class="button-text" font-size="9">ペースト</text>
+  
+  <!-- Import Execute Button -->
+  <rect x="25" y="265" width="150" height="20" fill="#10b981" rx="4"/>
+  <text x="100" y="277" text-anchor="middle" class="button-text" font-size="10">インポート実行</text>
+  
+  <!-- Warning Section -->
+  <text x="15" y="310" class="screen-title">注意事項</text>
+  <rect x="15" y="315" width="170" height="30" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" rx="4"/>
+  <text x="25" y="328" class="label-text" font-size="8">インポート時は既存データが</text>
+  <text x="25" y="338" class="label-text" font-size="8">上書きされます</text>
+</svg>

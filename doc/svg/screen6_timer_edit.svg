@@ -1,0 +1,57 @@
+<svg viewBox="0 0 200 350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .screen-title { font: bold 14px sans-serif; fill: #1f2937; }
+      .nav-text { font: 12px sans-serif; fill: #374151; }
+      .content-text { font: 11px sans-serif; fill: #4b5563; }
+      .button-text { font: bold 10px sans-serif; fill: #ffffff; }
+      .time-text { font: bold 16px sans-serif; fill: #1f2937; }
+      .label-text { font: 10px sans-serif; fill: #6b7280; }
+    </style>
+  </defs>
+  
+  <!-- Phone Frame -->
+  <rect width="200" height="350" fill="#f9fafb" stroke="#d1d5db" stroke-width="2" rx="12"/>
+  
+  <!-- Status Bar -->
+  <rect x="0" y="0" width="200" height="25" fill="#000000" rx="12"/>
+  <text x="10" y="17" class="button-text" font-size="8">9:41</text>
+  <text x="180" y="17" class="button-text" font-size="8">100%</text>
+  
+  <!-- Header -->
+  <rect x="0" y="25" width="200" height="45" fill="#f59e0b" rx="0"/>
+  <text x="25" y="52" class="button-text" font-size="16">← タイマー設定</text>
+  
+  <!-- Time Setting Section -->
+  <text x="15" y="90" class="screen-title">時間設定</text>
+  <rect x="15" y="95" width="170" height="70" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" rx="6"/>
+  
+  <!-- Time Input -->
+  <text x="60" y="115" class="label-text">分</text>
+  <text x="140" y="115" class="label-text">秒</text>
+  <rect x="40" y="120" width="40" height="30" fill="#f3f4f6" stroke="#d1d5db" rx="4"/>
+  <text x="60" y="140" text-anchor="middle" class="time-text" font-size="20">10</text>
+  <rect x="120" y="120" width="40" height="30" fill="#f3f4f6" stroke="#d1d5db" rx="4"/>
+  <text x="140" y="140" text-anchor="middle" class="time-text" font-size="20">00</text>
+  
+  <!-- Repeat Count Section -->
+  <text x="15" y="185" class="screen-title">繰り返し回数</text>
+  <rect x="15" y="190" width="170" height="35" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" rx="4"/>
+  <text x="20" y="210" class="content-text">1回のみ</text>
+  <text x="170" y="210" class="label-text">></text>
+  
+  <!-- Sound Setting -->
+  <text x="15" y="245" class="screen-title">通知音</text>
+  <rect x="15" y="250" width="170" height="35" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" rx="4"/>
+  <text x="20" y="270" class="content-text">デフォルト</text>
+  <text x="170" y="270" class="label-text">></text>
+  
+  <!-- Label Input -->
+  <text x="15" y="305" class="screen-title">ラベル</text>
+  <rect x="15" y="310" width="170" height="25" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" rx="4"/>
+  <text x="20" y="325" class="content-text">パスタ茹で時間</text>
+  
+  <!-- Save Button -->
+  <rect x="15" y="340" width="170" height="5" fill="#10b981" rx="4"/>
+  <text x="100" y="345" text-anchor="middle" class="button-text" font-size="12">保存</text>
+</svg>

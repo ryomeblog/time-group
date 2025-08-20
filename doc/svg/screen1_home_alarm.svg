@@ -1,0 +1,59 @@
+<svg viewBox="0 0 200 350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .screen-title { font: bold 14px sans-serif; fill: #1f2937; }
+      .nav-text { font: 12px sans-serif; fill: #374151; }
+      .content-text { font: 11px sans-serif; fill: #4b5563; }
+      .button-text { font: bold 10px sans-serif; fill: #ffffff; }
+      .time-text { font: bold 16px sans-serif; fill: #1f2937; }
+      .label-text { font: 10px sans-serif; fill: #6b7280; }
+    </style>
+  </defs>
+  
+  <!-- Phone Frame -->
+  <rect width="200" height="350" fill="#f9fafb" stroke="#d1d5db" stroke-width="2" rx="12"/>
+  
+  <!-- Status Bar -->
+  <rect x="0" y="0" width="200" height="25" fill="#000000" rx="12"/>
+  <text x="10" y="17" class="button-text" font-size="8">9:41</text>
+  <text x="180" y="17" class="button-text" font-size="8">100%</text>
+  
+  <!-- Header -->
+  <rect x="0" y="25" width="200" height="45" fill="#3b82f6" rx="0"/>
+  <text x="100" y="52" text-anchor="middle" class="button-text" font-size="16">アラーム管理</text>
+  
+  <!-- Tab Navigation -->
+  <rect x="15" y="80" width="80" height="35" fill="#3b82f6" rx="6"/>
+  <rect x="105" y="80" width="80" height="35" fill="#e5e7eb" rx="6"/>
+  <text x="55" y="101" text-anchor="middle" class="button-text">アラーム</text>
+  <text x="145" y="101" text-anchor="middle" class="nav-text">タイマー</text>
+  
+  <!-- Group List Title -->
+  <text x="15" y="140" class="screen-title">グループ一覧</text>
+  
+  <!-- Group Item 1 -->
+  <rect x="15" y="150" width="170" height="60" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" rx="6"/>
+  <text x="25" y="168" class="content-text" font-size="13">朝のアラーム</text>
+  <text x="25" y="183" class="label-text">3個のアラーム • 2個有効</text>
+  <text x="25" y="196" class="label-text" font-size="8">07:00, 07:30, 08:00</text>
+  
+  <!-- Group Toggle Button ON -->
+  <rect x="140" y="162" width="35" height="20" fill="#10b981" rx="10"/>
+  <circle cx="167" cy="172" r="8" fill="#ffffff"/>
+  <text x="155" y="158" class="label-text" font-size="8">グループ</text>
+  
+  <!-- Group Item 2 -->
+  <rect x="15" y="220" width="170" height="60" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" rx="6"/>
+  <text x="25" y="238" class="content-text" font-size="13">仕事用</text>
+  <text x="25" y="253" class="label-text">2個のアラーム • 全停止中</text>
+  <text x="25" y="266" class="label-text" font-size="8">09:00, 17:30</text>
+  
+  <!-- Group Toggle Button OFF -->
+  <rect x="140" y="232" width="35" height="20" fill="#d1d5db" rx="10"/>
+  <circle cx="148" cy="242" r="8" fill="#ffffff"/>
+  <text x="155" y="228" class="label-text" font-size="8">グループ</text>
+  
+  <!-- Add Group Button -->
+  <circle cx="170" cy="300" r="20" fill="#3b82f6"/>
+  <text x="170" y="307" text-anchor="middle" class="button-text" font-size="20">+</text>
+</svg>

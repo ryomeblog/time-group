@@ -1,0 +1,49 @@
+<svg viewBox="0 0 200 350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .screen-title { font: bold 14px sans-serif; fill: #1f2937; }
+      .nav-text { font: 12px sans-serif; fill: #374151; }
+      .content-text { font: 11px sans-serif; fill: #4b5563; }
+      .button-text { font: bold 10px sans-serif; fill: #ffffff; }
+      .time-text { font: bold 16px sans-serif; fill: #1f2937; }
+      .label-text { font: 10px sans-serif; fill: #6b7280; }
+      .active-text { font: bold 12px sans-serif; fill: #ffffff; }
+    </style>
+  </defs>
+  
+  <!-- Phone Frame - Dark Mode -->
+  <rect width="200" height="350" fill="#1f2937" stroke="#374151" stroke-width="2" rx="12"/>
+  
+  <!-- Status Bar -->
+  <rect x="0" y="0" width="200" height="25" fill="#000000" rx="12"/>
+  <text x="10" y="17" class="button-text" font-size="8">7:00</text>
+  <text x="180" y="17" class="button-text" font-size="8">100%</text>
+  
+  <!-- Timer Display -->
+  <text x="100" y="70" text-anchor="middle" class="active-text" font-size="36">00:00</text>
+  <text x="100" y="90" text-anchor="middle" class="active-text" font-size="14">パスタ茹で時間</text>
+  <text x="100" y="105" text-anchor="middle" class="active-text" font-size="10">料理用グループ</text>
+  
+  <!-- Pulsing Animation Rings -->
+  <circle cx="100" cy="160" r="50" fill="none" stroke="#f59e0b" stroke-width="3" opacity="0.8"/>
+  <circle cx="100" cy="160" r="65" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.5"/>
+  <circle cx="100" cy="160" r="80" fill="none" stroke="#f59e0b" stroke-width="1" opacity="0.2"/>
+  
+  <!-- Timer Icon -->
+  <circle cx="100" cy="160" r="25" fill="#f59e0b" opacity="0.8"/>
+  <text x="100" y="168" text-anchor="middle" class="button-text" font-size="20">⏰</text>
+  
+  <!-- Timer Finished Message -->
+  <text x="100" y="205" text-anchor="middle" class="active-text" font-size="12">タイマー終了！</text>
+  
+  <!-- Control Buttons -->
+  <rect x="60" y="240" width="80" height="40" fill="#ef4444" rx="6"/>
+  <text x="100" y="263" text-anchor="middle" class="button-text" font-size="14">停止</text>
+  
+  <!-- Group Control Button -->
+  <rect x="15" y="290" width="170" height="35" fill="#6b7280" rx="6"/>
+  <text x="100" y="310" text-anchor="middle" class="button-text" font-size="12">グループ全停止</text>
+  
+  <!-- Additional Info -->
+  <text x="100" y="335" text-anchor="middle" class="active-text" font-size="8">スワイプで操作</text>
+</svg>
